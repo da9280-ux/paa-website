@@ -1,7 +1,14 @@
 {
   "_help": "Rebuilt nightly by scripts/refresh_feeds.py from Google News. Add items to news-pinned.json to keep them permanently.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "company": "NRx Pharma",
+      "headline": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply",
+      "date": "2026-11-30",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5"
+    },
     {
       "company": "NRx Pharma",
       "headline": "NRx Pharmaceuticals Q3FY26 Results: Earnings call set for November 17, 2026",
@@ -15,13 +22,6 @@
       "date": "2026-10-30",
       "source": "PRLog",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb2VEOXhlZVhETFhGMlZSWXNkTlF6SEEzQVF6SzBuNTA3WG5NV0N5LWFxaEpzV2lHY2ZubjVjNC1DeFlwUEluNjJoMWNMN0dFYlZmUi1HZnVvODlrVnE5MndQRm9YV2FYWXFwSGo2azQ2c0J4aVVYVkc0R2dpRjBpVFJKRUFzbmcwVDE4ZUk4Q3hrNmtWVGpaWWtPQWxJSkM0MHZOb2tkbzE5TU1VOUtuZ3BpYWQxWHJsYWhNS1lvOUdvenl2V2ZKd2xyRkRBek8xb1FxWWtEUUNoN1YySHVJVXJLczRzcE1tQXNpRnBPZkFHTDlULUFwczRhZXFjRnNZS3c4X1pMcElseE03MXhNS1NuQQ?oc=5"
-    },
-    {
-      "company": "NRx Pharma",
-      "headline": "NRx Pharmaceuticals: Promising Ketamine Opportunity In Psychiatry (NASDAQ:NRXP)",
-      "date": "2026-09-14",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3JZVEVZOUF5ejV0Nlp1OGlkMzBqTWlkc2dzN2pscUZvaXFsTnA5dERwWWRLWUtra25COXBWTUpzUW9WVW5SZlJVMUo2enpjaldTSkxSb1NCZy1jd0xLa1ZjZDZmRnpRVlFZTVRfX2ZDU2ZUSHVNOXU1ZHRNUkwxakdkVVVHLVU5aUtYNEswS0ZGMUFJTF9uOWU3Ymc3MjBpSVBIZWxLVG8?oc=5"
     },
     {
       "company": "Madison Scientific",
