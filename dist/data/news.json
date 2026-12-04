@@ -1,7 +1,14 @@
 {
   "_help": "Rebuilt nightly by scripts/refresh_feeds.py from Google News. Add items to news-pinned.json to keep them permanently.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "company": "NRx Pharma",
+      "headline": "NRx Pharmaceuticals Q3FY26 Results: Earnings call set for November 17, 2026",
+      "date": "2026-11-17",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDJiN3dHcGM1YWVyMzFvSWFZeFNFQUZrTnh1RkRreFdGYW9mNXhSTmZzaVpoMGJwdjRSUURFNktIRHg1ZjBXdVF4ODZfOUU0Sy1MY0l1Y04xWDN4VG9BX0dpREtIUFpNZWFWZXktVlBrQVBDSHA2Z1lUejhjNFNfQVBKcFdNaFJBZW83a3VBdmV2eV9SWGtYSDRYcHZ4cHkwZTdLMGpGZUhFS3h2RUxPRHVNTEdkOERCMVR2QkFYRVJLdHE0?oc=5"
+    },
     {
       "company": "NRx Pharma",
       "headline": "NRX Pharma Gets FDA Approval for Preservative-Free Ketamine ANDA",
@@ -15,13 +22,6 @@
       "date": "2026-10-30",
       "source": "PRLog",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb2VEOXhlZVhETFhGMlZSWXNkTlF6SEEzQVF6SzBuNTA3WG5NV0N5LWFxaEpzV2lHY2ZubjVjNC1DeFlwUEluNjJoMWNMN0dFYlZmUi1HZnVvODlrVnE5MndQRm9YV2FYWXFwSGo2azQ2c0J4aVVYVkc0R2dpRjBpVFJKRUFzbmcwVDE4ZUk4Q3hrNmtWVGpaWWtPQWxJSkM0MHZOb2tkbzE5TU1VOUtuZ3BpYWQxWHJsYWhNS1lvOUdvenl2V2ZKd2xyRkRBek8xb1FxWWtEUUNoN1YySHVJVXJLczRzcE1tQXNpRnBPZkFHTDlULUFwczRhZXFjRnNZS3c4X1pMcElseE03MXhNS1NuQQ?oc=5"
-    },
-    {
-      "company": "NRx Pharma",
-      "headline": "NRx Pharma rises as FDA completes initial review of ketamine product",
-      "date": "2026-08-07",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXJwRUpnVFZBWm05V2dIZVlQQ0JpMnE0S0E0ZlJJRHJqeUpTZEU5NHFnZFVvVGVWaTU4aU5Sbnk3RWkzRzhRRVk0WmNJY0lreEh6bHZNVXhlUFFjbTRXM19ZbzNvRlpWRmZ5S0o2aGs3eU5JeFBMcldpa2dvV0cyRFRxNlFEUQ?oc=5"
     },
     {
       "company": "Madison Scientific",
