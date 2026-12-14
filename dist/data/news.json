@@ -1,14 +1,7 @@
 {
   "_help": "Rebuilt nightly by scripts/refresh_feeds.py from Google News. Add items to news-pinned.json to keep them permanently.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
-    {
-      "company": "NRx Pharma",
-      "headline": "NRx Pharmaceuticals (Nasdaq:NRXP) to Host GeNeuro Science Day in Miami on December 17",
-      "date": "2026-12-10",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2pndEJtZndpUVI4c0JMUk4yTnVGQThNZXAxd2llUEkwY0YwSy1xbzZXb0hNZkRsT09ReTlYbnFBS05FSGcwOUlNdUNfVHFxRnlhb0FEenhGRFkzTGFYY3ZPSTFhUWE1MDVqdURMUU1FNW0yUS1tWlF5N2xReHh3cC1wT2I1Ri00ckdCUm04d01UX3B4VkxaZzMxS2NkUQ?oc=5"
-    },
     {
       "company": "NRx Pharma",
       "headline": "Major FDA Victory; Preservative-Free Ketamine Approved Ahead of November 10 Goal Date as Commercial Launch Opportunity Comes Into Focus for NRx Pharma",
@@ -22,6 +15,13 @@
       "date": "2026-08-07",
       "source": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXJwRUpnVFZBWm05V2dIZVlQQ0JpMnE0S0E0ZlJJRHJqeUpTZEU5NHFnZFVvVGVWaTU4aU5Sbnk3RWkzRzhRRVk0WmNJY0lreEh6bHZNVXhlUFFjbTRXM19ZbzNvRlpWRmZ5S0o2aGs3eU5JeFBMcldpa2dvV0cyRFRxNlFEUQ?oc=5"
+    },
+    {
+      "company": "NRx Pharma",
+      "headline": "NRx Pharmaceuticals: 'Sell' On ZYESAMI/NRX-101 Failures & Depression Market Uncertainty (NASDAQ:NRXP)",
+      "date": "2026-05-20",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFQ0Tm9wTndpclJlZnU5R3VzZGxuRFc4aXkzR1dDVDRYTVl0LUVJemdRaTRNeXlkeDdtOWdIclNNNUlySlpUUzFYazBrN19KOUd1ekdUdHVYVW9ZTko0MGdrcjZDZmptcXFram5DSTY5al94WjcwcDNzN0tGNmxFdmF4U1EwOWdaVndQUVRXcl9EWS01WXNpQUJFVWsyLXVFb2pqQk1MaVIzSE55M28ySVMtbnlvUlJjX2RrNlljeE9zTkdv?oc=5"
     },
     {
       "company": "Madison Scientific",
