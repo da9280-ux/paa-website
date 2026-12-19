@@ -1,11 +1,11 @@
 {
   "_help": "Rebuilt nightly by scripts/refresh_feeds.py from Google News. Add items to news-pinned.json to keep them permanently.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "company": "NRx Pharma",
       "headline": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "scanx.trade",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5"
     },
